@@ -25,7 +25,7 @@
 
 ## Meus hobbies:
 
-- 💑🏾 Passar tempo com minha noiva
+- 💑🏾 Passar tempo com minha esposa
 - 🎮 Jogar com amigos
 - 💬 Aprender línguas novas
 - 🎸 Escutar música
