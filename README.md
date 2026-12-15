@@ -6,8 +6,8 @@
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=26&duration=3500&pause=800&color=00A1DE&center=true&vCenter=true&width=900&lines=Ol%C3%A1%2C+eu+sou+o+Fl%C3%A1vio+Farias!;Professor+de+tecnologia+no+Senac+SP;Dev+%E2%80%A2+Games+%E2%80%A2+Aulas+%E2%80%A2+Hardware;Hi!+I'm+Fl%C3%A1vio+%E2%80%94+English+version+below+%F0%9F%91%87" alt="Typing SVG"/></a>
 
   <p>
-    <a href="#-português">🇧🇷 Português</a> •
-    <a href="#-english">🇺🇸 English</a>
+    <a href="#-português"><img height="10" src="assets/Brasil_Flag.svg"/> Português</a> •
+    <a href="#-english"><img height="10" src="assets/UK_Flag.svg"/>English</a>
   </p>
 </div>
 
@@ -34,15 +34,15 @@
 
 ---
 
-## 🇧🇷 Português
+## <img height="15" src="assets/Brasil_Flag.svg"/> Português
 
 ### 👋 Sobre mim
 
-Sou profissional de TI e professor de tecnologia no **Senac São Paulo**. Antes da docência, trabalhei com um pouco de tudo na área — de manutenção de computadores a desenvolvimento de software — e hoje junto essa bagagem para ensinar, criar e resolver problemas.
+Sou profissional de TI e professor de tecnologia no **Senac São Paulo**. Antes da docência, trabalhei com um pouco de tudo na área, de manutenção de computadores a desenvolvimento de software, e hoje junto essa bagagem para ensinar, criar e resolver problemas.
 
 ### 🛠️ O que eu faço
 
-- 👨‍🏫 **Aulas e aulas particulares** — programação, lógica e algoritmos, orientação a objetos, banco de dados, IA e informática
+- 👨‍🏫 **Aulas e aulas particulares** — programação, lógica e algoritmos, orientação a objetos, banco de dados, IA, desenvolimento de jogos e informática
 - 🌐 **Sites** — do institucional ao portfólio
 - 🖥️ **Aplicativos** — desktop para Windows e apps Android
 - 🎮 **Jogos** — inclusive jogos educativos
@@ -51,7 +51,7 @@ Sou profissional de TI e professor de tecnologia no **Senac São Paulo**. Antes 
 
 ### 🚀 O que estou fazendo agora
 
-- 🏫 Lecionando no Técnico em Desenvolvimento de Sistemas (Banco de Dados e C#) e nos cursos de Inteligência Artificial e Informática Essencial
+- 🏫 Lecionando nos Técnicos em Desenvolvimento de Sistemas (Banco de Dados e C#) e Informática para Internet (JavaScript e React).
 - 🧊 Construindo a nova versão do meu site pessoal em **Three.js**: uma bancada de trabalho 3D onde cada objeto leva a uma seção
 
 ### ⚡ Projetos em destaque
@@ -74,15 +74,15 @@ Sou profissional de TI e professor de tecnologia no **Senac São Paulo**. Antes 
 - 💬 Aprender línguas novas
 - 🎸 Escutar música
 - 📚 Ler
-- 📺 Assistir séries, filmes e vídeos sobre dev
+- 📺 Assistir séries, filmes e vídeos sobre desenvolvimento
 
 ---
 
-## 🇺🇸 English
+## <img height="15" src="assets/UK_Flag.svg"/> English
 
 ### 👋 About me
 
-I'm an IT professional and technology instructor at **Senac São Paulo**, Brazil. Before teaching, I worked across many areas of IT — from computer repair to software development — and today I bring all of that together to teach, build and solve problems.
+I'm an IT professional and technology instructor at **Senac São Paulo**, Brazil. Before teaching, I worked across many areas of IT, from computer repair to software development, and today I bring all of that together to teach, build and solve problems.
 
 ### 🛠️ What I do
 
@@ -95,7 +95,7 @@ I'm an IT professional and technology instructor at **Senac São Paulo**, Brazil
 
 ### 🚀 What I'm doing now
 
-- 🏫 Teaching in the Systems Development technical program (Databases and C#) and in AI and computer basics courses
+- 🏫 Teaching in the Systems Development (Databases and C#) and Internet Informathics (JavaScript and React) technical programs
 - 🧊 Building the new version of my personal website in **Three.js**: a 3D workbench where each object leads to a section
 
 ### ⚡ Featured projects
