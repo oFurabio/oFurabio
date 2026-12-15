@@ -42,7 +42,7 @@ Sou profissional de TI e professor de tecnologia no **Senac São Paulo**. Antes 
 
 ### 🛠️ O que eu faço
 
-- 👨‍🏫 **Aulas e aulas particulares** — programação, lógica e algoritmos, orientação a objetos, banco de dados, IA, desenvolimento de jogos e informática
+- 👨‍🏫 **Aulas em sala e aulas particulares** — programação, lógica e algoritmos, orientação a objetos, banco de dados, IA, desenvolvimento de jogos, informática básica e pacote Office (~~365~~) 364
 - 🌐 **Sites** — do institucional ao portfólio
 - 🖥️ **Aplicativos** — desktop para Windows e apps Android
 - 🎮 **Jogos** — inclusive jogos educativos
@@ -86,7 +86,7 @@ I'm an IT professional and technology instructor at **Senac São Paulo**, Brazil
 
 ### 🛠️ What I do
 
-- 👨‍🏫 **Classes and private tutoring** — programming, logic and algorithms, OOP, databases, AI and computer basics
+- 👨‍🏫 **Classes and private tutoring** — programming, logic and algorithms, OOP, databases, AI, game development, computer basics and Office (~~365~~) 364
 - 🌐 **Websites** — from business pages to portfolios
 - 🖥️ **Applications** — Windows desktop and Android apps
 - 🎮 **Games** — including educational games
